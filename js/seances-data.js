@@ -1229,20 +1229,5 @@ window.SEANCES = [
   "contenuFr": null,
   "note": null,
   "photo": null
- },
- {
-  "id": 18758083762,
-  "date": "2026-06-02T18:15:50Z",
-  "type": "Swim",
-  "name": "Natation en soirée",
-  "sec": 1446,
-  "km": 0.9,
-  "hr": 123,
-  "hrMax": 143,
-  "effort": 12,
-  "contenu": null,
-  "contenuFr": null,
-  "note": null,
-  "photo": null
  }
 ];
