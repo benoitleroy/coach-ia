@@ -1244,20 +1244,5 @@ window.SEANCES = [
   "contenuFr": null,
   "note": null,
   "photo": null
- },
- {
-  "id": 18750784551,
-  "date": "2026-06-02T06:09:38Z",
-  "type": "Pilates",
-  "name": "Discipline",
-  "sec": 1663,
-  "km": 0,
-  "hr": 93,
-  "hrMax": 164,
-  "effort": 3,
-  "contenu": null,
-  "contenuFr": null,
-  "note": null,
-  "photo": null
  }
 ];
