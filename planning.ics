@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S49-0-soir@coach-ia
-DTSTAMP:20261130T180000Z
-DTSTART:20261130T173000Z
-DTEND:20261130T184500Z
-SUMMARY:🏋️ Force jambes 1 : squat (box ou NST\, parties jambes)
-DESCRIPTION:Première marche du cycle (semaine 1 = 5×5)\, sur le modèle NST : échauffement puis force puis endurance de force. Le squat se fait en goblet squat : une kettlebell (poids rond à poignée) tenue contre la poitrine à deux mains\, coudes sous la charge\, on descend les fesses entre les talons. Pas de barre sur le dos à cause de l'épaule. Tu dois finir en te disant que tu aurais pu en faire un peu plus : garde 5 % dans le réservoir.\n• Échauffement 10 min : 5 min de vélo en jambes seules\, facile\, puis 10 squats au poids du corps\, 10 fentes arrière par jambe et 20 s accroupi tout en bas\n• Montée en charge : goblet squat 5 reps à 8 kg puis 5 reps à 12 kg\n• Goblet squat 5×5 à 16 kg\, descente en 3 s\, 2 min de récup entre séries ; les 2 dernières reps doivent rester propres\n• Chaise contre le mur (dos au mur\, cuisses à l'horizontale) 3×40 s\, 1 min de récup\n• Montées sur box à 50 cm 3×8 par jambe au poids du corps (pousser sur le talon du pied posé sur la box)\, 1 min de récup\n• Gainage : planche latérale sur l'avant-bras gauche 3×30 s\, puis creux (dos plaqué au sol\, jambes tendues décollées\, bras le long du corps) 3×20 s\n• Retour au calme 5 min : étirement de l'avant de la hanche et des mollets\n⚑ Si tenir la kettlebell tire dans l'épaule droite\, passe au squat avec gilet lesté de 10 kg (ou à la ceinture de squat). Si tu as les garçons ce soir\, fais la version maison de 35 min (squats tempo\, montées sur une chaise\, gainage) sans aller à la salle.\n\nCoach IA — 2026-S49
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏋️ Force jambes 1 : squat (box ou NST\, parties jambes)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S49-1-matin@coach-ia
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T190000Z
 DTSTART:20261201T043000Z
 DTEND:20261201T053000Z
 SUMMARY:🚴 Home-trainer en aisance
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-2-matin@coach-ia
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T190000Z
 DTSTART:20261202T043000Z
 DTEND:20261202T053000Z
 SUMMARY:🧘 Mobilité bas du corps
@@ -45,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-2-soir@coach-ia
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T190000Z
 DTSTART:20261202T173000Z
 DTEND:20261202T184500Z
 SUMMARY:🔥 Box ou NST\, parties jambes : conditioning 20 min
@@ -58,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-3-matin@coach-ia
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T190000Z
 DTSTART:20261203T043000Z
 DTEND:20261203T053000Z
 SUMMARY:🚴 Home-trainer de récupération
@@ -71,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-4-soir@coach-ia
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T190000Z
 DTSTART:20261204T173000Z
 DTEND:20261204T184500Z
 SUMMARY:🏋️ Force jambes 2 : charnière de hanche (remplace l'haltérophilie suspendue)
@@ -84,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-6-matin@coach-ia
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T190000Z
 DTSTART:20261206T043000Z
 DTEND:20261206T053000Z
 SUMMARY:🏃 Sortie longue marche-course (ou home-trainer si tu as les garçons)
