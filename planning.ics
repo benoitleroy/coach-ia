@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S49-2-soir@coach-ia
-DTSTAMP:20261202T180000Z
-DTSTART:20261202T173000Z
-DTEND:20261202T184500Z
-SUMMARY:🔥 Box ou NST\, parties jambes : conditioning 20 min
-DESCRIPTION:La seule séance soutenue de la semaine : 20 min de travail aérobie continu\, à un effort où tu peux encore dire une phrase courte (6-7 sur 10). Le vélo Assault se fait jambes seules\, mains posées sur les cuisses. Les sauts sur box se font en début de séance\, quand tu es encore frais.\n• Échauffement 12 min : 5 min de vélo Assault jambes seules en progressif\, puis 2 tours de 10 squats\, 10 montées sur box et 10 fentes marchées\n• Sauts sur box basse à 40 cm 4×3 : atterrir en douceur\, redescendre en marchant\, 1 min de récup\n• 20 min en continu\, autant de tours que possible : 2 min de vélo Assault jambes seules\, 12 montées sur box\, 12 squats au poids du corps\, 10 fentes alternées\n• Niveaux : Scaled = 1 min 30 de vélo + 8 reps par exercice ; Intermediate = la version ci-dessus ; plus dur = Intermediate avec gilet lesté de 5 kg\n• Retour au calme : 5 min de vélo facile puis étirement des mollets et des quadriceps\n⚑ Si tu ne peux plus dire une phrase\, ralentis le vélo. Si tu as les garçons ce soir : 20 min de home-trainer à la maison à un effort de 7 sur 10\, sans sortir.\n\nCoach IA — 2026-S49
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🔥 Box ou NST\, parties jambes : conditioning 20 min
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S49-3-matin@coach-ia
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261202T190000Z
 DTSTART:20261203T043000Z
 DTEND:20261203T053000Z
 SUMMARY:🚴 Home-trainer de récupération
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-4-soir@coach-ia
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261202T190000Z
 DTSTART:20261204T173000Z
 DTEND:20261204T184500Z
 SUMMARY:🏋️ Force jambes 2 : charnière de hanche (remplace l'haltérophilie suspendue)
@@ -45,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-6-matin@coach-ia
-DTSTAMP:20261202T180000Z
+DTSTAMP:20261202T190000Z
 DTSTART:20261206T043000Z
 DTEND:20261206T053000Z
 SUMMARY:🏃 Sortie longue marche-course (ou home-trainer si tu as les garçons)
