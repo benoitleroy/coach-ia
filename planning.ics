@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S49-3-matin@coach-ia
-DTSTAMP:20261203T050000Z
-DTSTART:20261203T043000Z
-DTEND:20261203T053000Z
-SUMMARY:🚴 Home-trainer de récupération
-DESCRIPTION:On fait tourner les jambes après la séance d'hier. C'est très facile : tu dois sortir de là plus frais qu'en arrivant.\n• 5 min d'échauffement sous 120 W\n• 20 min à 130-145 W\, FC sous 130\, cadence libre\n• 5 min de retour au calme\, puis 2 min d'accroupi profond tenu\n⚑ Si tu as les jambes lourdes ou si tu as mal dormi\, coupe à 15 min.\n\nCoach IA — 2026-S49
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🚴 Home-trainer de récupération
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S49-4-soir@coach-ia
-DTSTAMP:20261203T050000Z
+DTSTAMP:20261203T060000Z
 DTSTART:20261204T173000Z
 DTEND:20261204T184500Z
 SUMMARY:🏋️ Force jambes 2 : charnière de hanche (remplace l'haltérophilie suspendue)
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S49-6-matin@coach-ia
-DTSTAMP:20261203T050000Z
+DTSTAMP:20261203T060000Z
 DTSTART:20261206T043000Z
 DTEND:20261206T053000Z
 SUMMARY:🏃 Sortie longue marche-course (ou home-trainer si tu as les garçons)
