@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S49-4-soir@coach-ia
-DTSTAMP:20261204T180000Z
-DTSTART:20261204T173000Z
-DTEND:20261204T184500Z
-SUMMARY:🏋️ Force jambes 2 : charnière de hanche (remplace l'haltérophilie suspendue)
-DESCRIPTION:L'haltérophilie du vendredi reste suspendue : à la place\, une séance qui travaille l'arrière des cuisses et les fessiers. Le hip thrust se fait dos appuyé sur un banc\, charge sur les hanches\, et on pousse le bassin vers le plafond. Le bras droit ne porte rien.\n• Échauffement 10 min : 5 min de vélo\, pont fessier 2×10\, bascule du buste (mains sur les hanches\, dos plat\, fesses en arrière) 2×10\n• Hip thrust 5×5 à 40 kg (barre posée sur un coussin\, guidée par la main gauche)\, 2 min de récup ; les 2 dernières reps propres\n• Soulevé de terre roumain sur une jambe (buste qui bascule en avant\, jambe arrière tendue\, dos plat) 3×8 par jambe\, kettlebell de 12 kg dans la main gauche uniquement\n• Fentes bulgares (pied arrière posé sur un banc\, descendre le genou arrière vers le sol) 3×8 par jambe au poids du corps\, 1 min 30 de récup\n• Gainage : pont fessier sur une jambe 3×10 par côté\, planche latérale sur l'avant-bras gauche 3×30 s\n• Retour au calme 5 min : étirement de l'arrière des cuisses et des fessiers\n⚑ Si manipuler la barre sollicite l'épaule droite\, remplace-la par un disque de 20 kg posé de la main gauche. Si tu récupères les garçons ce soir\, fais la séance à 17 h ou la version maison de 35 min (hip thrust dos sur le canapé\, fentes\, gainage).\n\nCoach IA — 2026-S49
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏋️ Force jambes 2 : charnière de hanche (remplace l'haltérophilie suspendue)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S49-6-matin@coach-ia
-DTSTAMP:20261204T180000Z
+DTSTAMP:20261204T190000Z
 DTSTART:20261206T043000Z
 DTEND:20261206T053000Z
 SUMMARY:🏃 Sortie longue marche-course (ou home-trainer si tu as les garçons)
