@@ -106,5 +106,5 @@ window.PROGRAMME = {
   "debut": "2026-08-31",
   "termine": true
  },
- "generatedAt": "2026-12-04T12:00:47.827Z"
+ "generatedAt": "2026-12-04T13:00:42.273Z"
 };
