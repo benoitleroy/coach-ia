@@ -97,7 +97,7 @@ window.PROGRAMME = {
    "date": "2026-11-21",
    "libelle": "Test hybride maison (samedi 21/11) : 10 km en aisance sous 55 min (FC moyenne < 155) le matin, puis l'après-midi 5 tractions strictes enchaînées + back squat 5 reps à 1,2× poids de corps (≈ 95 kg) + 500 m rameur."
   },
-  "semaineDansCycle": 14,
+  "semaineDansCycle": 15,
   "totalSemaines": 12,
   "bloc": null,
   "semaineDansBloc": null,
@@ -106,5 +106,5 @@ window.PROGRAMME = {
   "debut": "2026-08-31",
   "termine": true
  },
- "generatedAt": "2026-12-05T21:00:32.508Z"
+ "generatedAt": "2026-12-06T05:06:11.779Z"
 };
