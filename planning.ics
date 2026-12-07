@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S50-0-soir@coach-ia
-DTSTAMP:20261207T180000Z
-DTSTART:20261207T173000Z
-DTEND:20261207T184500Z
-SUMMARY:🏋️ Force A : squat (box ou NST jambes)
-DESCRIPTION:La programmation NST n'est pas encore fournie. Si tu as la séance NST\, ne garde que ses parties jambes\, sinon fais celle-ci\, construite comme chez eux : échauffement → force lourde → endurance de force. Semaine 1 de 4 (repère 5RM) : on cherche la charge où les 2 dernières reps restent propres\, avec 5 % gardés dans le réservoir. Le back squat à 80 kg attend le feu vert du chirurgien (pas de barre sur le dos). Si les garçons sont là ce soir : version maison de 35 min avec un haltère\, sans vélo d'échauffement.\n• Échauffement 10 min : Assault bike jambes seules 5 min facile\, puis 2×10 squats au poids du corps et 10 fentes arrière\n• Montée en charge en goblet squat (kettlebell tenue contre la poitrine\, coudes serrés\, on descend fesses entre les talons) : 8 reps à 12 kg\, puis 5 reps à 16 kg\n• Goblet squat 5×5 à ~20 kg\, 3 s en descente\, 2 min de récup. Si l'épaule tire\, passe au squat avec ceinture lestée ou au gilet lesté de 10 kg\n• Chaise contre le mur (dos au mur\, cuisses à l'horizontale) 3×30 s\, 1 min de récup\n• Fentes arrière avec gilet lesté (grand pas en arrière\, genou arrière qui frôle le sol) 3×8 par jambe\, 1 min 30 de récup\n• Dead bug jambes seules (sur le dos\, bas du dos plaqué au sol\, descendre une jambe tendue à la fois) 3×10\n• Retour au calme : 5 min de vélo très facile + étirement des fessiers\n⚑ Douleur à l'épaule = on arrête l'exercice. Si une rep se déforme (genoux qui rentrent\, dos qui s'arrondit)\, on baisse de 4 kg.\n\nCoach IA — 2026-S50
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏋️ Force A : squat (box ou NST jambes)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S50-1-matin@coach-ia
-DTSTAMP:20261207T180000Z
+DTSTAMP:20261207T190000Z
 DTSTART:20261208T043000Z
 DTEND:20261208T053000Z
 SUMMARY:🏃 Footing course-marche
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-2-soir@coach-ia
-DTSTAMP:20261207T180000Z
+DTSTAMP:20261207T190000Z
 DTSTART:20261209T173000Z
 DTEND:20261209T184500Z
 SUMMARY:🏋️ Force B : charnière et unilatéral (box ou NST jambes)
@@ -45,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-4-matin@coach-ia
-DTSTAMP:20261207T180000Z
+DTSTAMP:20261207T190000Z
 DTSTART:20261211T043000Z
 DTEND:20261211T053000Z
 SUMMARY:🧘 Mobilité bas du corps
@@ -58,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-4-soir@coach-ia
-DTSTAMP:20261207T180000Z
+DTSTAMP:20261207T190000Z
 DTSTART:20261211T173000Z
 DTEND:20261211T184500Z
 SUMMARY:🚴 Home-trainer : on réveille l'intensité
@@ -71,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-5-matin@coach-ia
-DTSTAMP:20261207T180000Z
+DTSTAMP:20261207T190000Z
 DTSTART:20261212T043000Z
 DTEND:20261212T053000Z
 SUMMARY:🏃 Sortie longue course-marche
@@ -84,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-6-matin@coach-ia
-DTSTAMP:20261207T180000Z
+DTSTAMP:20261207T190000Z
 DTSTART:20261213T043000Z
 DTEND:20261213T053000Z
 SUMMARY:🧘 Pilates bas du corps + sauna en option
