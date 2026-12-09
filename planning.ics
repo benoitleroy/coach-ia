@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S50-2-soir@coach-ia
-DTSTAMP:20261209T180000Z
-DTSTART:20261209T173000Z
-DTEND:20261209T184500Z
-SUMMARY:🏋️ Force B : charnière et unilatéral (box ou NST jambes)
-DESCRIPTION:La charnière\, c'est basculer le buste en avant\, dos plat\, en poussant les fesses en arrière. Aujourd'hui on la travaille avec le bras droit au repos. NST pas fournie : si tu fais la séance NST\, ne garde que les jambes. Le soulevé de terre avec trap bar attend la semaine prochaine. Si les garçons sont là ce soir : version maison de 35 min (pont fessier avec haltère\, montées sur une chaise solide).\n• Échauffement 10 min : vélo 5 min\, 2×10 ponts fessiers au sol\, 2×8 good morning mains sur les hanches (charnière sans charge)\n• Pont fessier lesté au sol (sur le dos\, disque de 20 kg posé sur les hanches et tenu de la main gauche\, monter les hanches en serrant les fesses) 5×5\, 2 min de récup. Monte jusqu'à la charge où les 2 dernières reps restent propres\n• Soulevé de terre roumain sur une jambe (kettlebell de 12 à 16 kg dans la main GAUCHE\, buste qui bascule dos plat\, jambe arrière tendue) 3×8 par jambe\, 1 min 30 de récup\n• Montées sur box de 50 cm avec gilet lesté de 10 kg (on monte en poussant sur le talon du pied posé sur la box) 3×8 par jambe\, 1 min 30 de récup\n• Gainage creux jambes seules (sur le dos\, bras le long du corps\, jambes tendues décollées) 3×20 s\n• Retour au calme : 5 min + étirement des ischios (arrière des cuisses)\n⚑ Rien ne doit tirer dans l'épaule droite. Si le dos travaille plus que les fesses ou les ischios\, baisse la charge.\n\nCoach IA — 2026-S50
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏋️ Force B : charnière et unilatéral (box ou NST jambes)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S50-4-matin@coach-ia
-DTSTAMP:20261209T180000Z
+DTSTAMP:20261209T190000Z
 DTSTART:20261211T043000Z
 DTEND:20261211T053000Z
 SUMMARY:🧘 Mobilité bas du corps
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-4-soir@coach-ia
-DTSTAMP:20261209T180000Z
+DTSTAMP:20261209T190000Z
 DTSTART:20261211T173000Z
 DTEND:20261211T184500Z
 SUMMARY:🚴 Home-trainer : on réveille l'intensité
@@ -45,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-5-matin@coach-ia
-DTSTAMP:20261209T180000Z
+DTSTAMP:20261209T190000Z
 DTSTART:20261212T043000Z
 DTEND:20261212T053000Z
 SUMMARY:🏃 Sortie longue course-marche
@@ -58,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-6-matin@coach-ia
-DTSTAMP:20261209T180000Z
+DTSTAMP:20261209T190000Z
 DTSTART:20261213T043000Z
 DTEND:20261213T053000Z
 SUMMARY:🧘 Pilates bas du corps + sauna en option
