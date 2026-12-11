@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S50-4-soir@coach-ia
-DTSTAMP:20261211T180000Z
-DTSTART:20261211T173000Z
-DTEND:20261211T184500Z
-SUMMARY:🚴 Home-trainer : on réveille l'intensité
-DESCRIPTION:Cette séance remplace l'haltérophilie\, toujours suspendue. On fait de courtes accélérations fortes mais pas à fond\, pour retrouver de la vitesse sans fatiguer. Si c'est le soir où tu récupères les garçons\, fais-la vers 17 h 30 avant le resto.\n• 10 min progressives\, FC de 110 à 135\n• 6×20 s fort (8/10)\, 1 min 40 très facile entre chaque\n• 10 min en aisance\n• 5 min de retour au calme\n⚑ Si ton dernier sprint est nettement moins puissant que le premier\, tu arrêtes les sprints.\n\nCoach IA — 2026-S50
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🚴 Home-trainer : on réveille l'intensité
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S50-5-matin@coach-ia
-DTSTAMP:20261211T180000Z
+DTSTAMP:20261211T190000Z
 DTSTART:20261212T043000Z
 DTEND:20261212T053000Z
 SUMMARY:🏃 Sortie longue course-marche
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-6-matin@coach-ia
-DTSTAMP:20261211T180000Z
+DTSTAMP:20261211T190000Z
 DTSTART:20261213T043000Z
 DTEND:20261213T053000Z
 SUMMARY:🧘 Pilates bas du corps + sauna en option
