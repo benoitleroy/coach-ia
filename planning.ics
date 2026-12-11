@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S50-4-matin@coach-ia
-DTSTAMP:20261211T050000Z
-DTSTART:20261211T043000Z
-DTEND:20261211T053000Z
-SUMMARY:🧘 Mobilité bas du corps
-DESCRIPTION:15 min à la maison. Le travail d'épaule de la routine overhead squat (élastique\, bâton au-dessus de la tête) est suspendu à cause de la blessure : on garde seulement les chevilles et les hanches.\n• Mobilité des chevilles genou-mur 2×10 par côté\n• Accroupi profond tenu 3×30 s\n• Hanches en 90/90 (assis\, une jambe pliée devant et une sur le côté\, basculer d'un côté à l'autre) 2×6\n• Respiration allongée sur le dos\, 2 min\n⚑ Jamais d'appui sur le bras droit.\n\nCoach IA — 2026-S50
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🧘 Mobilité bas du corps
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S50-4-soir@coach-ia
-DTSTAMP:20261211T050000Z
+DTSTAMP:20261211T060000Z
 DTSTART:20261211T173000Z
 DTEND:20261211T184500Z
 SUMMARY:🚴 Home-trainer : on réveille l'intensité
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-5-matin@coach-ia
-DTSTAMP:20261211T050000Z
+DTSTAMP:20261211T060000Z
 DTSTART:20261212T043000Z
 DTEND:20261212T053000Z
 SUMMARY:🏃 Sortie longue course-marche
@@ -45,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S50-6-matin@coach-ia
-DTSTAMP:20261211T050000Z
+DTSTAMP:20261211T060000Z
 DTSTART:20261213T043000Z
 DTEND:20261213T053000Z
 SUMMARY:🧘 Pilates bas du corps + sauna en option
