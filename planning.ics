@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S50-5-matin@coach-ia
-DTSTAMP:20261212T050000Z
-DTSTART:20261212T043000Z
-DTEND:20261212T053000Z
-SUMMARY:🏃 Sortie longue course-marche
-DESCRIPTION:C'est la plus longue séance de la semaine\, à la sensation : allure libre\, marche autorisée\, à finir avec l'envie d'en faire plus. Si les garçons sont là ce week-end : 50 min de home-trainer en aisance.\n• 10 min de marche rapide\, puis course très lente\n• 30 min de course à la sensation\, FC sous 140. Marche 1 min dès qu'elle dépasse 140\n• 5 min de marche\n• Étirement des mollets et des fessiers\, 5 min\n⚑ Si quelque chose tire dans les jambes\, tu rentres en marchant\, et on garde le même format la semaine prochaine.\n\nCoach IA — 2026-S50
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏃 Sortie longue course-marche
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S50-6-matin@coach-ia
-DTSTAMP:20261212T050000Z
+DTSTAMP:20261212T060000Z
 DTSTART:20261213T043000Z
 DTEND:20261213T053000Z
 SUMMARY:🧘 Pilates bas du corps + sauna en option
