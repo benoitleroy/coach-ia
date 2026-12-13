@@ -5,16 +5,107 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S50-6-matin@coach-ia
-DTSTAMP:20261212T210000Z
-DTSTART:20261213T043000Z
-DTEND:20261213T053000Z
-SUMMARY:🧘 Pilates bas du corps + sauna en option
-DESCRIPTION:25 min à la maison\, sans jamais t'appuyer sur le bras droit. En option\, si tu es libre : sauna et hammam à Cap Provence\, sans nager (épaule).\n• Respiration et bascules du bassin sur le dos\, 5 min\n• Pont fessier 2×12\n• Ouverture des genoux avec élastique (sur le dos\, pieds au sol\, écarter les genoux contre l'élastique) 2×15\n• Ciseaux de jambes sur le dos 2×20\n• Étirement des fessiers et du devant de hanche\, 5 min\n• Option : 2×10 min de sauna + hammam à Cap Provence\n⚑ Pas de sauna si tu as une séance de qualité dans les 12 h qui suivent.\n\nCoach IA — 2026-S50
+UID:2026-S51-0-soir@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261214T173000Z
+DTEND:20261214T184500Z
+SUMMARY:🚴 Home-trainer de reprise — 30 min
+DESCRIPTION:On réveille le moteur à la maison\, ça marche avec ou sans les enfants. Tu dois pouvoir parler en continu tout du long\, aucun effort ne doit piquer.\n• 5 min très souple\, cadence libre\n• 20 min en aisance : cadence 85-90 tours par minute\, FC sous 130 bpm\n• 5 min de retour au calme\, très souple\n• 2 min d'étirement des mollets et des quadriceps\, debout contre un mur\n⚑ Si la FC dépasse 135 bpm sur du plat facile\, tu baisses la résistance : ce soir\, le but est de rouler\, pas de te mesurer.\n\nCoach IA — 2026-S51
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:🧘 Pilates bas du corps + sauna en option
+DESCRIPTION:🚴 Home-trainer de reprise — 30 min
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S51-1-matin@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261215T043000Z
+DTEND:20261215T053000Z
+SUMMARY:🧘 Mobilité bas du corps + gainage — 15 min
+DESCRIPTION:Séance à la maison pour préparer la force du soir. Le travail d'overhead squat (squat bras tendus au-dessus de la tête\, au manche à balai ou à l'élastique) est SUSPENDU tant que l'épaule n'est pas libérée : on garde seulement les chevilles\, les hanches et le dos.\n• Mobilité de cheville genou-mur (pied à 10 cm du mur\, amener le genou toucher le mur sans décoller le talon) : 2×10 par jambe\n• Accroupi profond tenu 3×30 s\, mains posées sur les genoux\, talons au sol\n• Rotation du haut du dos assis\, bras croisés sur la poitrine : 2×8 de chaque côté\n• Pont fessier (allongé sur le dos\, pousser les hanches vers le plafond) : 2×12\n• Dead bug jambes seules (sur le dos\, bras le long du corps\, descendre une jambe tendue sans creuser le bas du dos) : 2×10\n⚑ Rien ne doit solliciter l'épaule droite : aucun appui sur le bras droit\, aucun bras au-dessus de la tête.\n\nCoach IA — 2026-S51
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🧘 Mobilité bas du corps + gainage — 15 min
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S51-1-soir@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261215T173000Z
+DTEND:20261215T184500Z
+SUMMARY:🏋️ Force A — squat (box ou NST bas du corps\, ou maison si les enfants sont là)
+DESCRIPTION:Je n'ai pas le programme NST de la semaine : soit tu fais à la box les seules parties bas du corps de la séance NST\, en niveau Scaled\, soit tu suis cette séance construite sur leur modèle. Si tu as les garçons ce soir\, tu la fais à la maison avec un haltère. L'intention est de reprendre le mouvement de squat proprement. Pas de barre sur le dos\, et on ne cherche pas encore ta référence de 80 kg : c'est la semaine 1\, la technique compte plus que la charge.\n• Échauffement 10 min : 5 min de vélo souple\, puis 2×10 squats au poids du corps et 10 genou-mur par jambe\n• FORCE : squat gobelet (haltère tenu vertical contre la poitrine\, le bras gauche prend l'essentiel du poids\, descendre fesses en arrière\, dos droit) 5×5 avec 12 kg\, puis 16 kg si c'est propre et indolore. 2 min de récup entre les séries\, les 2 dernières reps doivent rester propres\n• ENDURANCE DE FORCE : chaise contre le mur (dos au mur\, cuisses parallèles au sol) 3×30 s\, 1 min de récup\n• Fentes arrière alternées au poids du corps (un grand pas en arrière\, le genou arrière frôle le sol) 3×8 par jambe\, 1 min de récup\n• Gainage : planche latérale sur l'avant-bras GAUCHE uniquement 3×20 s\, et dead bug jambes seules 2×10\n• Retour au calme : 5 min de vélo très souple\, puis étirement des fessiers et des quadriceps\n⚑ Si l'épaule tire en tenant l'haltère\, tu le poses et tu fais les squats au poids du corps sur un box\, avec 3 s de descente. Pas de conditioning ce soir : une seule intention.\n\nCoach IA — 2026-S51
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Force A — squat (box ou NST bas du corps\, ou maison si les enfants sont là)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S51-2-matin@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261216T043000Z
+DTEND:20261216T053000Z
+SUMMARY:🏃 Marche/course alternée — 30 min (ou home-trainer si les enfants sont là)
+DESCRIPTION:Ta première course depuis 10 semaines. Alterner la marche et la course n'a rien d'une triche (c'est la méthode Billat) : ça laisse aux tendons le temps de se réhabituer. Tout se fait à la sensation\, en restant capable de parler. Si tu as les garçons ce matin\, tu fais à la place 30 min de home-trainer en aisance.\n• 5 min de marche active\, frontale allumée\n• 8 × (2 min de course en aisance\, FC sous 140 bpm / 1 min de marche)\n• 3 min de marche de retour au calme\n• Mollets : 2×10 montées sur pointes de pieds\, lentes\, sur une marche\n⚑ Si tu as une douleur au tendon d'Achille\, au mollet ou au genou\, tu finis en marchant. Version enfants : home-trainer 30 min\, FC sous 130 bpm.\n\nCoach IA — 2026-S51
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏃 Marche/course alternée — 30 min (ou home-trainer si les enfants sont là)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S51-3-soir@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261217T173000Z
+DTEND:20261217T184500Z
+SUMMARY:😴 Journée off complète
+DESCRIPTION:Ta journée sans rien. Ce soir\, l'objectif est d'être couché tôt pour viser 7 h 30 de sommeil.\n• Pas d'écran 30 min avant de dormir\n• Au lit avant 22 h 30\n\nCoach IA — 2026-S51
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:😴 Journée off complète
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S51-4-soir@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261218T173000Z
+DTEND:20261218T184500Z
+SUMMARY:🏋️ Force B — charnière + unilatéral (remplace l'haltéro suspendue)
+DESCRIPTION:La séance d'haltérophilie du vendredi reste suspendue à cause de l'épaule. Elle est remplacée par une séance bas du corps centrée sur la charnière de hanche\, sans rien porter de lourd avec les bras. Tu la fais à la box\, ou à la maison (barre + banc) si c'est le soir où tu récupères les garçons avant le resto.\n• Échauffement 10 min : vélo ou Echo bike jambes seules (bras posés\, ils ne tirent pas)\, puis 2×10 ponts fessiers et 2×10 good mornings sans charge (mains sur les hanches\, buste penché vers l'avant\, dos plat)\n• FORCE : hip thrust (dos appuyé sur un banc\, barre posée sur les hanches avec une mousse\, pousser les hanches vers le plafond\, les mains ne font que stabiliser la barre) 5×5 à 40 kg\, 2 min de récup\n• Step-ups sur box de 40 cm (monter sur la box en poussant sur la jambe d'appui) au poids du corps : 3×8 par jambe\, 1 min de récup\n• Soulevé de terre roumain sur une jambe au poids du corps (main GAUCHE posée au mur\, buste qui bascule\, jambe arrière tendue) : 3×6 par jambe\n• Gainage : pont fessier sur une jambe\, tenu 3×20 s par côté\n• Retour au calme : 5 min de vélo souple\, puis étirement des ischios et des fessiers\n⚑ Au moindre tiraillement dans l'épaule en posant la barre\, tu fais les hip thrusts au poids du corps sur une jambe. Rien de lourd en bas du corps demain matin.\n\nCoach IA — 2026-S51
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Force B — charnière + unilatéral (remplace l'haltéro suspendue)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S51-5-matin@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261219T043000Z
+DTEND:20261219T053000Z
+SUMMARY:🏃 Sortie longue facile — 45 min (ou home-trainer si les enfants sont là)
+DESCRIPTION:Sans les garçons\, tu fais 45 min de marche/course\, avec des montées de course un peu plus longues que mercredi\, toujours à la sensation. Avec les garçons\, tu fais 45 min de home-trainer en aisance. Pas d'intensité : les jambes sortent de la force d'hier.\n• 5 min de marche active\n• 10 × (3 min de course en aisance\, FC sous 140 bpm / 1 min de marche)\, avec des variations d'allure libres si ça vient naturellement\n• Fin en 5 min de marche\n• Étirement des mollets et des fléchisseurs de hanche\, 3 min\n⚑ Si la nuit a été sous 6 h 30\, tu fais tout en marche rapide ou en home-trainer facile\, sans culpabiliser.\n\nCoach IA — 2026-S51
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏃 Sortie longue facile — 45 min (ou home-trainer si les enfants sont là)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S51-6-matin@coach-ia
+DTSTAMP:20261213T050500Z
+DTSTART:20261220T043000Z
+DTEND:20261220T053000Z
+SUMMARY:🚴 Home-trainer « réveil » — 30/30 Billat au vélo\, 35 min
+DESCRIPTION:Un premier petit rappel d'intensité\, sur le vélo pour épargner les tendons. Les 30 s appuyées doivent être dures mais contrôlées\, sans sprint à fond. Seulement si les feux sont au vert\, sinon tu fais 35 min en aisance.\n• 15 min d'échauffement progressif\, de très facile à soutenu\n• Bloc 1 : 6 × (30 s appuyé\, environ 220-240 W\, dur mais contrôlé / 30 s très souple)\n• 3 min très souple\n• Bloc 2 : 6 × (30 s appuyé / 30 s très souple)\n• 8 min de retour au calme\, très souple\n⚑ Tu ne fais les 30/30 que si tu as dormi au moins 7 h ET que ton HRV est à 28 ou plus ce matin. Sinon\, 35 min en aisance\, FC sous 130 bpm.\n\nCoach IA — 2026-S51
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚴 Home-trainer « réveil » — 30/30 Billat au vélo\, 35 min
 END:VALARM
 END:VEVENT
 END:VCALENDAR
