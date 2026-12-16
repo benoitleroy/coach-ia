@@ -1169,20 +1169,5 @@ window.SEANCES = [
   "contenuFr": null,
   "note": null,
   "photo": null
- },
- {
-  "id": 18980502910,
-  "date": "2026-06-19T08:11:52Z",
-  "type": "Run",
-  "name": "Course à pied le matin",
-  "sec": 1066,
-  "km": 3.4,
-  "hr": 146,
-  "hrMax": 161,
-  "effort": 19,
-  "contenu": null,
-  "contenuFr": null,
-  "note": null,
-  "photo": null
  }
 ];
