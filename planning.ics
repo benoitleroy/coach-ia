@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S51-4-soir@coach-ia
-DTSTAMP:20261218T180000Z
-DTSTART:20261218T173000Z
-DTEND:20261218T184500Z
-SUMMARY:🏋️ Force B — charnière + unilatéral (remplace l'haltéro suspendue)
-DESCRIPTION:La séance d'haltérophilie du vendredi reste suspendue à cause de l'épaule. Elle est remplacée par une séance bas du corps centrée sur la charnière de hanche\, sans rien porter de lourd avec les bras. Tu la fais à la box\, ou à la maison (barre + banc) si c'est le soir où tu récupères les garçons avant le resto.\n• Échauffement 10 min : vélo ou Echo bike jambes seules (bras posés\, ils ne tirent pas)\, puis 2×10 ponts fessiers et 2×10 good mornings sans charge (mains sur les hanches\, buste penché vers l'avant\, dos plat)\n• FORCE : hip thrust (dos appuyé sur un banc\, barre posée sur les hanches avec une mousse\, pousser les hanches vers le plafond\, les mains ne font que stabiliser la barre) 5×5 à 40 kg\, 2 min de récup\n• Step-ups sur box de 40 cm (monter sur la box en poussant sur la jambe d'appui) au poids du corps : 3×8 par jambe\, 1 min de récup\n• Soulevé de terre roumain sur une jambe au poids du corps (main GAUCHE posée au mur\, buste qui bascule\, jambe arrière tendue) : 3×6 par jambe\n• Gainage : pont fessier sur une jambe\, tenu 3×20 s par côté\n• Retour au calme : 5 min de vélo souple\, puis étirement des ischios et des fessiers\n⚑ Au moindre tiraillement dans l'épaule en posant la barre\, tu fais les hip thrusts au poids du corps sur une jambe. Rien de lourd en bas du corps demain matin.\n\nCoach IA — 2026-S51
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏋️ Force B — charnière + unilatéral (remplace l'haltéro suspendue)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S51-5-matin@coach-ia
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261218T190000Z
 DTSTART:20261219T043000Z
 DTEND:20261219T053000Z
 SUMMARY:🏃 Sortie longue facile — 45 min (ou home-trainer si les enfants sont là)
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S51-6-matin@coach-ia
-DTSTAMP:20261218T180000Z
+DTSTAMP:20261218T190000Z
 DTSTART:20261220T043000Z
 DTEND:20261220T053000Z
 SUMMARY:🚴 Home-trainer « réveil » — 30/30 Billat au vélo\, 35 min
