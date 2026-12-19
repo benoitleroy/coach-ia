@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S51-5-matin@coach-ia
-DTSTAMP:20261219T050000Z
-DTSTART:20261219T043000Z
-DTEND:20261219T053000Z
-SUMMARY:🏃 Sortie longue facile — 45 min (ou home-trainer si les enfants sont là)
-DESCRIPTION:Sans les garçons\, tu fais 45 min de marche/course\, avec des montées de course un peu plus longues que mercredi\, toujours à la sensation. Avec les garçons\, tu fais 45 min de home-trainer en aisance. Pas d'intensité : les jambes sortent de la force d'hier.\n• 5 min de marche active\n• 10 × (3 min de course en aisance\, FC sous 140 bpm / 1 min de marche)\, avec des variations d'allure libres si ça vient naturellement\n• Fin en 5 min de marche\n• Étirement des mollets et des fléchisseurs de hanche\, 3 min\n⚑ Si la nuit a été sous 6 h 30\, tu fais tout en marche rapide ou en home-trainer facile\, sans culpabiliser.\n\nCoach IA — 2026-S51
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏃 Sortie longue facile — 45 min (ou home-trainer si les enfants sont là)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S51-6-matin@coach-ia
-DTSTAMP:20261219T050000Z
+DTSTAMP:20261219T060000Z
 DTSTART:20261220T043000Z
 DTEND:20261220T053000Z
 SUMMARY:🚴 Home-trainer « réveil » — 30/30 Billat au vélo\, 35 min
