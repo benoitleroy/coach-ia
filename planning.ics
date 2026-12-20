@@ -5,16 +5,68 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S51-6-matin@coach-ia
-DTSTAMP:20261219T210000Z
-DTSTART:20261220T043000Z
-DTEND:20261220T053000Z
-SUMMARY:🚴 Home-trainer « réveil » — 30/30 Billat au vélo\, 35 min
-DESCRIPTION:Un premier petit rappel d'intensité\, sur le vélo pour épargner les tendons. Les 30 s appuyées doivent être dures mais contrôlées\, sans sprint à fond. Seulement si les feux sont au vert\, sinon tu fais 35 min en aisance.\n• 15 min d'échauffement progressif\, de très facile à soutenu\n• Bloc 1 : 6 × (30 s appuyé\, environ 220-240 W\, dur mais contrôlé / 30 s très souple)\n• 3 min très souple\n• Bloc 2 : 6 × (30 s appuyé / 30 s très souple)\n• 8 min de retour au calme\, très souple\n⚑ Tu ne fais les 30/30 que si tu as dormi au moins 7 h ET que ton HRV est à 28 ou plus ce matin. Sinon\, 35 min en aisance\, FC sous 130 bpm.\n\nCoach IA — 2026-S51
+UID:2026-S52-0-matin@coach-ia
+DTSTAMP:20261220T050500Z
+DTSTART:20261221T043000Z
+DTEND:20261221T053000Z
+SUMMARY:🧘 Mobilité bas du corps + gainage
+DESCRIPTION:15 min à la maison avant 6 h. Ta garde n'est pas connue\, donc tous les matins se font à la maison : c'est faisable avec ou sans les garçons. Le travail d'overhead squat au PVC et les dislocations d'épaule sont suspendus à cause de l'épaule. On garde seulement la partie chevilles et hanches.\n• Montées de genoux sur place\, 2 min\, pour chauffer\n• Mobilité de cheville genou-mur (pied à 10 cm du mur\, amener le genou au mur sans décoller le talon) : 2×10 par jambe\n• Accroupi profond tenu (talons au sol\, mains jointes devant la poitrine\, sans t'appuyer sur le bras droit) : 3×30 s\n• Fentes arrière lentes au poids du corps (un grand pas en arrière\, genou arrière qui frôle le sol) : 2×8 par jambe\n• Pont fessier (sur le dos\, pousser les hanches vers le plafond\, serrer les fesses 2 s en haut) : 3×12\n• Dead bug (sur le dos\, jambes à 90°\, descendre une jambe tendue vers le sol sans creuser le dos\, bras droit posé au sol) : 3×8 par côté\n⚑ La moindre douleur à l'épaule = on arrête l'exercice. Aucun appui sur le bras droit.\n\nCoach IA — 2026-S52
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:🚴 Home-trainer « réveil » — 30/30 Billat au vélo\, 35 min
+DESCRIPTION:🧘 Mobilité bas du corps + gainage
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S52-1-soir@coach-ia
+DTSTAMP:20261220T050500Z
+DTSTART:20261222T173000Z
+DTEND:20261222T184500Z
+SUMMARY:🏋️ Force A : squat (box ou NST\, sinon maison)
+DESCRIPTION:Je n'ai pas la programmation NST de la semaine. Si la box propose une séance NST bas du corps\, garde seulement la partie squat en niveau Scaled et coupe à 45 min. Sinon\, fais cette séance. Si tu as les garçons ce soir\, fais-la à la maison avec le squat gobelet. Tu dois finir en te disant que tu pouvais en faire un peu plus (garder 5 % dans le réservoir). Ces charges servent de référence pour le bloc : la semaine prochaine\, +2\,5 kg si les 5 séries sortent propres.\n• Échauffement 8 min : 4 min de vélo facile (home-trainer ou Assault bike jambes seules) + 10 squats au poids du corps + 10 fentes arrière\n• Test sans charge : front squat bras croisés (barre posée sur l'avant des épaules\, bras croisés devant\, coudes hauts). Barre à vide ×8\, puis 30 kg ×5. Si l'épaule droite tire\, passe au squat gobelet.\n• Front squat bras croisés 5×5 à 40 kg (environ 50 % de ta référence de 80 kg)\, 2 min de récup. Sinon\, squat gobelet (kettlebell tenue contre la poitrine\, coudes serrés) 5×5 à 20 kg\n• Fente bulgare (pied arrière posé sur un banc\, descendre le genou arrière vers le sol) : 3×6 par jambe au poids du corps\, 90 s de récup\n• Chaise contre le mur (dos au mur\, cuisses parallèles au sol) : 3×30 s\, 60 s de récup\n• Retour au calme 5 min : vélo très facile + étirement de l'avant de la hanche\, 2×30 s par côté\n⚑ Si tu as dormi moins de 6 h 30 ou si ton HRV est sous 26 : fais 3×5 au lieu de 5×5\, à la même charge. Douleur à l'épaule = squat gobelet ou arrêt.\n\nCoach IA — 2026-S52
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Force A : squat (box ou NST\, sinon maison)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S52-2-matin@coach-ia
+DTSTAMP:20261220T050500Z
+DTSTART:20261223T043000Z
+DTEND:20261223T053000Z
+SUMMARY:🚴 Home-trainer en aisance
+DESCRIPTION:25 min très faciles avant 6 h\, en restant sous 130 bpm. Tu dois pouvoir parler en continu. Garde le buste redressé\, les mains posées en haut du cintre et le bras droit relâché.\n• 5 min d'échauffement progressif\, cadence 85 tr/min\n• 15 min stables entre 115 et 130 bpm\, cadence 85-90 tr/min\n• 5 min de retour au calme en moulinant léger\n• 2 min d'étirement des mollets et de l'arrière des cuisses\n⚑ Au-dessus de 130 bpm\, baisse la résistance. Si l'épaule gêne en appui sur le cintre\, redresse-toi ou lâche la main droite.\n\nCoach IA — 2026-S52
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚴 Home-trainer en aisance
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S52-5-matin@coach-ia
+DTSTAMP:20261220T050500Z
+DTSTART:20261226T043000Z
+DTEND:20261226T053000Z
+SUMMARY:🏋️ Force B : charnière + travail sur une jambe
+DESCRIPTION:35 min à la box si elle est ouverte le 26\, sinon à la maison. Le thème est la charnière de hanche (basculer le buste en gardant le dos plat)\, avec des charges légères tenues uniquement dans la main gauche. Repos de jeudi et vendredi = tu arrives frais\, mais on reste à environ 7/10 d'effort.\n• Échauffement 6 min : 3 min de vélo facile + 10 ponts fessiers + 10 balancés de jambe par côté\n• Soulevé de terre sur une jambe (buste qui bascule vers l'avant\, jambe arrière tendue\, dos plat) avec la kettlebell ou l'haltère dans la main GAUCHE seulement : 4×6 par jambe à 12-16 kg\, 90 s de récup\n• Hip thrust (haut du dos appuyé sur un banc ou le canapé\, pousser les hanches vers le haut) : 4×8 au poids du corps ou avec un disque de 10-20 kg posé sur les hanches\, 90 s de récup\n• Montées sur box de 40-50 cm (monter sur une jambe sans pousser avec l'autre) : 3×8 par jambe\, 60 s de récup\n• Gainage latéral sur l'avant-bras GAUCHE seulement : 3×20 s + dead bug 2×8 par côté\n• Retour au calme 5 min : étirement de l'arrière des cuisses et des fessiers\n⚑ Aucune charge dans la main droite. Si le bas du dos s'arrondit\, baisse la charge.\n\nCoach IA — 2026-S52
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Force B : charnière + travail sur une jambe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S52-6-matin@coach-ia
+DTSTAMP:20261220T050500Z
+DTSTART:20261227T043000Z
+DTEND:20261227T053000Z
+SUMMARY:🏃 Course-marche facile (ou home-trainer)
+DESCRIPTION:30 min en alternant course et marche\, à la sensation (méthode Billat : l'allure peut varier librement\, seule la sensation de facilité compte). Si tu es sans les garçons\, tu sors dehors. Si tu les as\, fais 30 min de home-trainer sous 130 bpm. Ce n'est pas encore une sortie longue : on protège les tendons après le 17/12.\n• 5 min de marche rapide pour chauffer\n• 20 min en alternant 4 min de course très facile et 1 min de marche\, sous 140 bpm\, en pouvant parler\n• Si ta FC dépasse 140 bpm : marche jusqu'à repasser sous 130\n• 5 min de marche + étirement des mollets et de l'arrière des cuisses\, 2×30 s\n⚑ Douleur au tendon d'Achille\, au mollet ou au genou = on rentre en marchant. 30 min maximum.\n\nCoach IA — 2026-S52
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏃 Course-marche facile (ou home-trainer)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
