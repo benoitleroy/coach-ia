@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S52-0-matin@coach-ia
-DTSTAMP:20261221T050000Z
-DTSTART:20261221T043000Z
-DTEND:20261221T053000Z
-SUMMARY:🧘 Mobilité bas du corps + gainage
-DESCRIPTION:15 min à la maison avant 6 h. Ta garde n'est pas connue\, donc tous les matins se font à la maison : c'est faisable avec ou sans les garçons. Le travail d'overhead squat au PVC et les dislocations d'épaule sont suspendus à cause de l'épaule. On garde seulement la partie chevilles et hanches.\n• Montées de genoux sur place\, 2 min\, pour chauffer\n• Mobilité de cheville genou-mur (pied à 10 cm du mur\, amener le genou au mur sans décoller le talon) : 2×10 par jambe\n• Accroupi profond tenu (talons au sol\, mains jointes devant la poitrine\, sans t'appuyer sur le bras droit) : 3×30 s\n• Fentes arrière lentes au poids du corps (un grand pas en arrière\, genou arrière qui frôle le sol) : 2×8 par jambe\n• Pont fessier (sur le dos\, pousser les hanches vers le plafond\, serrer les fesses 2 s en haut) : 3×12\n• Dead bug (sur le dos\, jambes à 90°\, descendre une jambe tendue vers le sol sans creuser le dos\, bras droit posé au sol) : 3×8 par côté\n⚑ La moindre douleur à l'épaule = on arrête l'exercice. Aucun appui sur le bras droit.\n\nCoach IA — 2026-S52
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🧘 Mobilité bas du corps + gainage
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S52-1-soir@coach-ia
-DTSTAMP:20261221T050000Z
+DTSTAMP:20261221T060000Z
 DTSTART:20261222T173000Z
 DTEND:20261222T184500Z
 SUMMARY:🏋️ Force A : squat (box ou NST\, sinon maison)
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S52-2-matin@coach-ia
-DTSTAMP:20261221T050000Z
+DTSTAMP:20261221T060000Z
 DTSTART:20261223T043000Z
 DTEND:20261223T053000Z
 SUMMARY:🚴 Home-trainer en aisance
@@ -45,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S52-5-matin@coach-ia
-DTSTAMP:20261221T050000Z
+DTSTAMP:20261221T060000Z
 DTSTART:20261226T043000Z
 DTEND:20261226T053000Z
 SUMMARY:🏋️ Force B : charnière + travail sur une jambe
@@ -58,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S52-6-matin@coach-ia
-DTSTAMP:20261221T050000Z
+DTSTAMP:20261221T060000Z
 DTSTART:20261227T043000Z
 DTEND:20261227T053000Z
 SUMMARY:🏃 Course-marche facile (ou home-trainer)
