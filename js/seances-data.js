@@ -1124,35 +1124,5 @@ window.SEANCES = [
   "contenuFr": null,
   "note": null,
   "photo": null
- },
- {
-  "id": 19094122124,
-  "date": "2026-06-28T07:49:07Z",
-  "type": "Run",
-  "name": "Course à pied le matin",
-  "sec": 4567,
-  "km": 9.8,
-  "hr": 126,
-  "hrMax": 147,
-  "effort": 24,
-  "contenu": null,
-  "contenuFr": null,
-  "note": null,
-  "photo": null
- },
- {
-  "id": 19093571572,
-  "date": "2026-06-28T06:48:44Z",
-  "type": "Run",
-  "name": "Course à pied le matin",
-  "sec": 3404,
-  "km": 9.9,
-  "hr": 139,
-  "hrMax": 169,
-  "effort": 36,
-  "contenu": null,
-  "contenuFr": null,
-  "note": null,
-  "photo": null
  }
 ];
