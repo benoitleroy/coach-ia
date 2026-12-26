@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S52-5-matin@coach-ia
-DTSTAMP:20261226T050000Z
-DTSTART:20261226T043000Z
-DTEND:20261226T053000Z
-SUMMARY:🏋️ Force B : charnière + travail sur une jambe
-DESCRIPTION:35 min à la box si elle est ouverte le 26\, sinon à la maison. Le thème est la charnière de hanche (basculer le buste en gardant le dos plat)\, avec des charges légères tenues uniquement dans la main gauche. Repos de jeudi et vendredi = tu arrives frais\, mais on reste à environ 7/10 d'effort.\n• Échauffement 6 min : 3 min de vélo facile + 10 ponts fessiers + 10 balancés de jambe par côté\n• Soulevé de terre sur une jambe (buste qui bascule vers l'avant\, jambe arrière tendue\, dos plat) avec la kettlebell ou l'haltère dans la main GAUCHE seulement : 4×6 par jambe à 12-16 kg\, 90 s de récup\n• Hip thrust (haut du dos appuyé sur un banc ou le canapé\, pousser les hanches vers le haut) : 4×8 au poids du corps ou avec un disque de 10-20 kg posé sur les hanches\, 90 s de récup\n• Montées sur box de 40-50 cm (monter sur une jambe sans pousser avec l'autre) : 3×8 par jambe\, 60 s de récup\n• Gainage latéral sur l'avant-bras GAUCHE seulement : 3×20 s + dead bug 2×8 par côté\n• Retour au calme 5 min : étirement de l'arrière des cuisses et des fessiers\n⚑ Aucune charge dans la main droite. Si le bas du dos s'arrondit\, baisse la charge.\n\nCoach IA — 2026-S52
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏋️ Force B : charnière + travail sur une jambe
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S52-6-matin@coach-ia
-DTSTAMP:20261226T050000Z
+DTSTAMP:20261226T070000Z
 DTSTART:20261227T043000Z
 DTEND:20261227T053000Z
 SUMMARY:🏃 Course-marche facile (ou home-trainer)
