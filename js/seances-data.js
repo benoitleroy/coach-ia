@@ -1109,20 +1109,5 @@ window.SEANCES = [
   "contenuFr": null,
   "note": null,
   "photo": null
- },
- {
-  "id": 19105814374,
-  "date": "2026-06-29T05:52:08Z",
-  "type": "Pilates",
-  "name": "Pilates le matin",
-  "sec": 1459,
-  "km": 0,
-  "hr": 100,
-  "hrMax": 159,
-  "effort": 3,
-  "contenu": null,
-  "contenuFr": null,
-  "note": null,
-  "photo": null
  }
 ];
