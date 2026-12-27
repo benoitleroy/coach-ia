@@ -5,16 +5,68 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S52-6-matin@coach-ia
-DTSTAMP:20261226T210000Z
-DTSTART:20261227T043000Z
-DTEND:20261227T053000Z
-SUMMARY:🏃 Course-marche facile (ou home-trainer)
-DESCRIPTION:30 min en alternant course et marche\, à la sensation (méthode Billat : l'allure peut varier librement\, seule la sensation de facilité compte). Si tu es sans les garçons\, tu sors dehors. Si tu les as\, fais 30 min de home-trainer sous 130 bpm. Ce n'est pas encore une sortie longue : on protège les tendons après le 17/12.\n• 5 min de marche rapide pour chauffer\n• 20 min en alternant 4 min de course très facile et 1 min de marche\, sous 140 bpm\, en pouvant parler\n• Si ta FC dépasse 140 bpm : marche jusqu'à repasser sous 130\n• 5 min de marche + étirement des mollets et de l'arrière des cuisses\, 2×30 s\n⚑ Douleur au tendon d'Achille\, au mollet ou au genou = on rentre en marchant. 30 min maximum.\n\nCoach IA — 2026-S52
+UID:2026-S53-0-soir@coach-ia
+DTSTAMP:20261227T050300Z
+DTSTART:20261228T173000Z
+DTEND:20261228T184500Z
+SUMMARY:🏋️ Force bas du corps A (30 min)
+DESCRIPTION:Réapprendre à charger les jambes sans solliciter l'épaule ; tu dois finir en te disant que tu aurais pu faire une série de plus. Créneau box ou NST : à la maison si tu as les garçons ; sinon la box est possible\, uniquement la partie jambes de la séance NST\, niveau Scaled. Ta référence de 80 kg au squat ne sert pas cette semaine : pas de barre sur le dos.\n• Échauffement 5 min : 2 min de marche rapide sur place\, 10 squats sans charge\, 10 ponts fessiers (allongé sur le dos\, monter le bassin)\, 10 montées sur pointes\n• Squat lent sans charge 3×10 : descendre en 4 secondes\, remonter normalement\, bras croisés ou relâchés\, 1 min de récup\n• Fente arrière (reculer un pied\, descendre le genou vers le sol) 3×8 par jambe\, haltère de 10 kg dans la main GAUCHE\, bras le long du corps\, 1 min de récup\n• Charnière de hanches (dos plat\, pousser les fesses en arrière\, haltère qui glisse le long de la cuisse) 3×8\, 10 kg main GAUCHE\, 1 min de récup\n• Gainage sur le dos 3×8 par jambe : bas du dos collé au sol\, bras le long du corps\, tendre une jambe puis l'autre sans toucher le sol\, 30 s de récup\n• Retour au calme 2 min : respiration lente\, étirement des cuisses et des mollets\n⚑ Douleur à l'épaule = tu arrêtes l'exercice. Si les 2 dernières répétitions ne sont pas propres\, continue sans haltère.\n\nCoach IA — 2026-S53
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:🏃 Course-marche facile (ou home-trainer)
+DESCRIPTION:🏋️ Force bas du corps A (30 min)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S53-1-matin@coach-ia
+DTSTAMP:20261227T050300Z
+DTSTART:20261229T043000Z
+DTEND:20261229T053000Z
+SUMMARY:🚴 Home-trainer facile + chevilles (30 min)
+DESCRIPTION:Faire tourner les jambes après la force ; tu dois pouvoir parler en phrases complètes du début à la fin. La séance se fait à la maison\, elle marche donc avec ou sans les garçons.\n• 5 min très souple\, 90 à 110 W\n• 15 min régulières entre 120 et 145 W\, FC sous 130 bpm\n• 5 min de retour au calme\, sous 100 W\n• Mobilité des chevilles 2×10 par côté : pied à plat face au mur\, avancer le genou jusqu'au mur sans décoller le talon\n• Accroupi profond tenu 3×30 s\, talons au sol\, main gauche sur un appui si besoin\n⚑ FC au-dessus de 140 bpm : baisse les watts. Aucun exercice bras au-dessus de la tête\, même au bâton : la mobilité overhead squat se limite aux chevilles et aux hanches.\n\nCoach IA — 2026-S53
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚴 Home-trainer facile + chevilles (30 min)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S53-2-soir@coach-ia
+DTSTAMP:20261227T050300Z
+DTSTART:20261230T173000Z
+DTEND:20261230T184500Z
+SUMMARY:🏋️ Force bas du corps B (30 min)
+DESCRIPTION:Même logique que lundi avec d'autres mouvements\, surtout une jambe à la fois et du maintien immobile. Créneau box ou NST aux mêmes conditions : à la maison avec les garçons\, box possible sans eux\, partie jambes seulement.\n• Échauffement 5 min : marche sur place\, 10 squats\, 10 ponts fessiers\, 5 montées sur box par jambe sans charge\n• Montée sur box (un pied dessus\, monter sans pousser avec l'autre jambe\, redescendre lentement) 3×8 par jambe\, haltère de 10 kg main GAUCHE\, 1 min de récup\n• Pont fessier sur une jambe 3×10 par jambe\, sans charge\, 45 s de récup\n• Chaise contre le mur (dos plaqué\, cuisses à l'horizontale) 3×40 s\, 45 s de récup\n• Montées sur pointes debout 3×12\, descendre en 3 secondes\, 45 s de récup\n• Gainage latéral sur le coude GAUCHE uniquement 3×25 s\, bras droit relâché le long du corps\n• Retour au calme 2 min : étirement des fessiers et des mollets\n⚑ Si les courbatures de lundi te gênent encore dans les escaliers\, fais 2 séries au lieu de 3.\n\nCoach IA — 2026-S53
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Force bas du corps B (30 min)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S53-4-soir@coach-ia
+DTSTAMP:20261227T050300Z
+DTSTART:20270101T173000Z
+DTEND:20270101T184500Z
+SUMMARY:🚴 Home-trainer facile (25 min)
+DESCRIPTION:Cette séance remplace l'haltérophilie\, toujours suspendue. À faire en fin d'après-midi\, avant le dîner ou le resto : c'est une remise en route\, tu dois en sortir plus frais qu'en y entrant.\n• 5 min très souple\, 90 à 110 W\n• 15 min entre 120 et 145 W\, FC sous 130 bpm\, avec 3 fois 20 s de pédalage plus rapide sans forcer\n• 5 min de retour au calme\, sous 100 W\n⚑ Nuit de moins de 6 h 30 après le réveillon : remplace par 20 min de marche\, ou repos.\n\nCoach IA — 2026-S53
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🚴 Home-trainer facile (25 min)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-S53-6-matin@coach-ia
+DTSTAMP:20261227T050300Z
+DTSTART:20270103T043000Z
+DTEND:20270103T053000Z
+SUMMARY:🏃 Course-marche facile (45 min)
+DESCRIPTION:C'est la sortie la plus longue de la semaine\, moitié moins que celle du 17/12 et beaucoup plus facile. Cours à la sensation\, l'allure n'a aucune importance. Si tu as les garçons : 45 min de home-trainer à la maison\, 120 à 145 W\, FC sous 135 bpm.\n• 5 min de marche rapide\n• 5 blocs de 5 min de course facile + 2 min de marche\, FC sous 140 bpm\, sur terrain plat\n• 5 min de marche pour redescendre\n• Étirement des mollets 2×30 s par jambe\n⚑ FC au-dessus de 140 bpm : tu marches jusqu'à repasser sous 125. Douleur vive au mollet\, au tendon ou au genou : tu rentres en marchant.\n\nCoach IA — 2026-S53
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:🏃 Course-marche facile (45 min)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
