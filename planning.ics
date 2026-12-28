@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S53-0-soir@coach-ia
-DTSTAMP:20261228T180000Z
-DTSTART:20261228T173000Z
-DTEND:20261228T184500Z
-SUMMARY:🏋️ Force bas du corps A (30 min)
-DESCRIPTION:Réapprendre à charger les jambes sans solliciter l'épaule ; tu dois finir en te disant que tu aurais pu faire une série de plus. Créneau box ou NST : à la maison si tu as les garçons ; sinon la box est possible\, uniquement la partie jambes de la séance NST\, niveau Scaled. Ta référence de 80 kg au squat ne sert pas cette semaine : pas de barre sur le dos.\n• Échauffement 5 min : 2 min de marche rapide sur place\, 10 squats sans charge\, 10 ponts fessiers (allongé sur le dos\, monter le bassin)\, 10 montées sur pointes\n• Squat lent sans charge 3×10 : descendre en 4 secondes\, remonter normalement\, bras croisés ou relâchés\, 1 min de récup\n• Fente arrière (reculer un pied\, descendre le genou vers le sol) 3×8 par jambe\, haltère de 10 kg dans la main GAUCHE\, bras le long du corps\, 1 min de récup\n• Charnière de hanches (dos plat\, pousser les fesses en arrière\, haltère qui glisse le long de la cuisse) 3×8\, 10 kg main GAUCHE\, 1 min de récup\n• Gainage sur le dos 3×8 par jambe : bas du dos collé au sol\, bras le long du corps\, tendre une jambe puis l'autre sans toucher le sol\, 30 s de récup\n• Retour au calme 2 min : respiration lente\, étirement des cuisses et des mollets\n⚑ Douleur à l'épaule = tu arrêtes l'exercice. Si les 2 dernières répétitions ne sont pas propres\, continue sans haltère.\n\nCoach IA — 2026-S53
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🏋️ Force bas du corps A (30 min)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S53-1-matin@coach-ia
-DTSTAMP:20261228T180000Z
+DTSTAMP:20261228T190000Z
 DTSTART:20261229T043000Z
 DTEND:20261229T053000Z
 SUMMARY:🚴 Home-trainer facile + chevilles (30 min)
@@ -32,7 +19,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S53-2-soir@coach-ia
-DTSTAMP:20261228T180000Z
+DTSTAMP:20261228T190000Z
 DTSTART:20261230T173000Z
 DTEND:20261230T184500Z
 SUMMARY:🏋️ Force bas du corps B (30 min)
@@ -45,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S53-4-soir@coach-ia
-DTSTAMP:20261228T180000Z
+DTSTAMP:20261228T190000Z
 DTSTART:20270101T173000Z
 DTEND:20270101T184500Z
 SUMMARY:🚴 Home-trainer facile (25 min)
@@ -58,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-S53-6-matin@coach-ia
-DTSTAMP:20261228T180000Z
+DTSTAMP:20261228T190000Z
 DTSTART:20270103T043000Z
 DTEND:20270103T053000Z
 SUMMARY:🏃 Course-marche facile (45 min)
