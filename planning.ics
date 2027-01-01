@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coach IA — entraînement
 BEGIN:VEVENT
-UID:2026-S53-4-soir@coach-ia
-DTSTAMP:20270101T180000Z
-DTSTART:20270101T173000Z
-DTEND:20270101T184500Z
-SUMMARY:🚴 Home-trainer facile (25 min)
-DESCRIPTION:Cette séance remplace l'haltérophilie\, toujours suspendue. À faire en fin d'après-midi\, avant le dîner ou le resto : c'est une remise en route\, tu dois en sortir plus frais qu'en y entrant.\n• 5 min très souple\, 90 à 110 W\n• 15 min entre 120 et 145 W\, FC sous 130 bpm\, avec 3 fois 20 s de pédalage plus rapide sans forcer\n• 5 min de retour au calme\, sous 100 W\n⚑ Nuit de moins de 6 h 30 après le réveillon : remplace par 20 min de marche\, ou repos.\n\nCoach IA — 2026-S53
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:🚴 Home-trainer facile (25 min)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-S53-6-matin@coach-ia
-DTSTAMP:20270101T180000Z
+DTSTAMP:20270101T190000Z
 DTSTART:20270103T043000Z
 DTEND:20270103T053000Z
 SUMMARY:🏃 Course-marche facile (45 min)
